@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cyclops Cyber Library - Free, open-access cybersecurity and IT learning resources for everyone. Explore 65+ resources across 12+ categories.">
+  <meta name="keywords" content="cybersecurity, IT learning, free resources, cyber library, ethical hacking, network security, penetration testing">
+  <meta name="author" content="Cyclops Cyber Library">
+  <meta name="theme-color" content="#0a0a0a">
+
+  <meta property="og:title" content="Cyclops Cyber Library - Free Cybersecurity & IT Learning Resources">
+  <meta property="og:description" content="Free, open-access cybersecurity and IT learning resources for everyone. Start learning today.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cyclopscyberlibrary.org">
+  <meta property="og:image" content="assets/images/og-banner.png">
+  <meta property="og:locale" content="en_US">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cyclops Cyber Library - Free Cybersecurity & IT Learning Resources">
+  <meta name="twitter:description" content="Free, open-access cybersecurity and IT learning resources for everyone.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5L10 25v25c0 25 16 40 40 45 24-5 40-20 40-45V25L50 5z' fill='%2300ff41' opacity='0.9'/%3E%3Cpath d='M50 12L18 28v22c0 20 13 33 32 37 19-4 32-17 32-37V28L50 12z' fill='%231a1a1a'/%3E%3Cpath d='M50 20L26 33v18c0 16 10 26 24 29 14-3 24-13 24-29V33L50 20z' fill='%2300ff41' opacity='0.6'/%3E%3Ctext x='50' y='68' font-size='36' font-weight='bold' text-anchor='middle' fill='%2300ff41' font-family='Arial'%3E⊕%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5L10 25v25c0 25 16 40 40 45 24-5 40-20 40-45V25L50 5z' fill='%2300ff41' opacity='0.9'/%3E%3Cpath d='M50 12L18 28v22c0 20 13 33 32 37 19-4 32-17 32-37V28L50 12z' fill='%231a1a1a'/%3E%3Cpath d='M50 20L26 33v18c0 16 10 26 24 29 14-3 24-13 24-29V33L50 20z' fill='%2300ff41' opacity='0.6'/%3E%3Ctext x='50' y='68' font-size='36' font-weight='bold' text-anchor='middle' fill='%2300ff41' font-family='Arial'%3E⊕%3C/text%3E%3C/svg%3E">
+
+  <title>Cyclops Cyber Library - Free Cybersecurity & IT Learning Resources</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-overlay" class="page-loader" role="status" aria-label="Loading">
+    <div class="spinner spinner-lg" aria-hidden="true"></div>
+    <span class="page-loader-text">Loading...</span>
+    <div class="page-loader-bar"><div class="page-loader-bar-inner"></div></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Cyclops Cyber Library Home">
+        <span class="logo-icon" aria-hidden="true">🔒</span>
+        <span class="logo-text">Cyclops <span class="logo-text-accent">Cyber Library</span></span>
+      </a>
+      <nav class="nav" id="nav-menu" role="navigation" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active" data-page="home">Home</a>
+        <a href="resources.html" class="nav-link" data-page="resources">Resources</a>
+        <a href="categories.html" class="nav-link" data-page="categories">Categories</a>
+        <a href="about.html" class="nav-link" data-page="about">About</a>
+        <a href="contact.html" class="nav-link" data-page="contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <span id="theme-icon" class="fas fa-moon" aria-hidden="true"></span>
+        </button>
+        <button id="nav-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Free Knowledge
+        </div>
+        <h1 class="hero-title">Your Gateway to <span class="highlight">Cyber Knowledge</span></h1>
+        <p class="hero-subtitle">Free, open-access cybersecurity and IT learning resources for everyone.</p>
+        <div class="hero-actions">
+          <a href="resources.html" class="btn btn-primary btn-lg">Browse Resources</a>
+          <a href="about.html" class="btn btn-secondary btn-lg">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value">12+</div>
+            <div class="hero-stat-label">Categories</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">65+</div>
+            <div class="hero-stat-label">Resources</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value">Free</div>
+            <div class="hero-stat-label">Access</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section" aria-label="Search resources">
+      <div class="container">
+        <div class="search-container">
+          <div class="search-bar" id="hero-search" role="search">
+            <span class="search-icon fas fa-search" aria-hidden="true"></span>
+            <input type="text" id="hero-search-input" class="search-input" placeholder="Search thousands of free resources..." autocomplete="off" aria-label="Search resources">
+            <select id="hero-category-filter" class="search-filter" aria-label="Filter by category" style="display:none;">
+              <option value="all">All Categories</option>
+            </select>
+            <button class="search-clear" id="search-clear" aria-label="Clear search">✕</button>
+            <button class="search-btn" aria-label="Search" type="button"><span>🔎</span> Search</button>
+          </div>
+          <div id="search-dropdown" class="search-dropdown" hidden></div>
+          <div class="search-filters" id="search-filter-chips">
+            <button class="search-filter-chip active" data-category="all">All</button>
+            <button class="search-filter-chip" data-category="Ethical Hacking">Ethical Hacking</button>
+            <button class="search-filter-chip" data-category="Cybersecurity">Cybersecurity</button>
+            <button class="search-filter-chip" data-category="Linux">Linux</button>
+            <button class="search-filter-chip" data-category="Networking">Networking</button>
+            <button class="search-filter-chip" data-category="Programming">Programming</button>
+            <button class="search-filter-chip" data-category="Web Security">Web Security</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Resources -->
+    <section class="section featured-section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Top Picks</span>
+          <h2 id="featured-heading">Featured Resources</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="resources-grid" id="featured-resources" role="list" aria-label="Featured resources"></div>
+      </div>
+    </section>
+
+    <!-- Latest Resources -->
+    <section class="section latest-section" aria-labelledby="latest-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">New</span>
+          <h2 id="latest-heading">Latest Additions</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="resources-grid" id="latest-resources" role="list" aria-label="Latest resources"></div>
+      </div>
+    </section>
+
+    <!-- Popular Resources -->
+    <section class="section popular-section" aria-labelledby="popular-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Trending</span>
+          <h2 id="popular-heading">Most Popular</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="resources-grid" id="popular-resources" role="list" aria-label="Popular resources"></div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section categories-section" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Explore</span>
+          <h2 id="categories-heading">Browse Categories</h2>
+          <p>Explore our comprehensive collection of cybersecurity and IT resources</p>
+          <div class="section-divider"></div>
+        </div>
+        <div class="categories-grid" id="categories-grid">
+          <a href="resources.html?category=Ethical%20Hacking" class="category-card">
+            <div class="category-icon">🔓</div>
+            <h3 class="category-name">Ethical Hacking</h3>
+            <span class="category-count" data-category="Ethical Hacking">5 resources</span>
+          </a>
+          <a href="resources.html?category=Cybersecurity" class="category-card">
+            <div class="category-icon">🛡️</div>
+            <h3 class="category-name">Cybersecurity</h3>
+            <span class="category-count" data-category="Cybersecurity">8 resources</span>
+          </a>
+          <a href="resources.html?category=Linux" class="category-card">
+            <div class="category-icon">🐧</div>
+            <h3 class="category-name">Linux</h3>
+            <span class="category-count" data-category="Linux">6 resources</span>
+          </a>
+          <a href="resources.html?category=Networking" class="category-card">
+            <div class="category-icon">🌐</div>
+            <h3 class="category-name">Networking</h3>
+            <span class="category-count" data-category="Networking">7 resources</span>
+          </a>
+          <a href="resources.html?category=Programming" class="category-card">
+            <div class="category-icon">💻</div>
+            <h3 class="category-name">Programming</h3>
+            <span class="category-count" data-category="Programming">6 resources</span>
+          </a>
+          <a href="resources.html?category=Web%20Security" class="category-card">
+            <div class="category-icon">🔒</div>
+            <h3 class="category-name">Web Security</h3>
+            <span class="category-count" data-category="Web Security">5 resources</span>
+          </a>
+          <a href="resources.html?category=Penetration%20Testing" class="category-card">
+            <div class="category-icon">🔨</div>
+            <h3 class="category-name">Penetration Testing</h3>
+            <span class="category-count" data-category="Penetration Testing">4 resources</span>
+          </a>
+          <a href="resources.html?category=Digital%20Forensics" class="category-card">
+            <div class="category-icon">🔍</div>
+            <h3 class="category-name">Digital Forensics</h3>
+            <span class="category-count" data-category="Digital Forensics">3 resources</span>
+          </a>
+          <a href="resources.html?category=Malware%20Analysis" class="category-card">
+            <div class="category-icon">🦠</div>
+            <h3 class="category-name">Malware Analysis</h3>
+            <span class="category-count" data-category="Malware Analysis">4 resources</span>
+          </a>
+          <a href="resources.html?category=Cryptography" class="category-card">
+            <div class="category-icon">🔐</div>
+            <h3 class="category-name">Cryptography</h3>
+            <span class="category-count" data-category="Cryptography">3 resources</span>
+          </a>
+          <a href="resources.html?category=OSINT" class="category-card">
+            <div class="category-icon">🕵️</div>
+            <h3 class="category-name">OSINT</h3>
+            <span class="category-count" data-category="OSINT">3 resources</span>
+          </a>
+          <a href="resources.html?category=Cloud%20Security" class="category-card">
+            <div class="category-icon">☁️</div>
+            <h3 class="category-name">Cloud Security</h3>
+            <span class="category-count" data-category="Cloud Security">4 resources</span>
+          </a>
+          <a href="resources.html?category=SOC%20%26%20Incident%20Response" class="category-card">
+            <div class="category-icon">📊</div>
+            <h3 class="category-name">SOC & Incident Response</h3>
+            <span class="category-count" data-category="SOC & Incident Response">3 resources</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Paths / Features -->
+    <section class="section learning-section" aria-labelledby="learning-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Paths</span>
+          <h2 id="learning-heading">Learning Paths</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="features-grid" role="list" aria-label="Learning paths">
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">🌱</div>
+            <h3 class="feature-title">Beginner Friendly</h3>
+            <p class="feature-description">Start your cybersecurity journey with carefully curated paths designed for newcomers. No prior experience needed.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">⚡</div>
+            <h3 class="feature-title">Hands-On Practice</h3>
+            <p class="feature-description">Learn by doing with real-world scenarios, practical exercises, and step-by-step walkthroughs.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">🌍</div>
+            <h3 class="feature-title">Community Driven</h3>
+            <p class="feature-description">Open-source contributions from cybersecurity professionals worldwide. Always improving, always growing.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">🔓</div>
+            <h3 class="feature-title">Always Free</h3>
+            <p class="feature-description">No subscriptions, no paywalls, no sign-ups required. Knowledge should be accessible to everyone.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">📚</div>
+            <h3 class="feature-title">Structured Curriculum</h3>
+            <p class="feature-description">Follow organized learning paths from fundamentals to advanced topics with clear milestones.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <div class="feature-icon">🏆</div>
+            <h3 class="feature-title">Industry Recognized</h3>
+            <p class="feature-description">Content aligned with industry certifications and real-world job requirements.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="cta-heading">Start Learning Today</h2>
+          <p>No sign-ups. No subscriptions. Just knowledge.</p>
+          <div class="section-divider"></div>
+          <div style="margin-top: 2rem;">
+            <a href="resources.html" class="btn btn-primary btn-lg">Browse Resources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Cyclops Cyber Library Home">
+            <span class="logo-icon" aria-hidden="true">🔒</span>
+            <span class="logo-text">Cyclops <span class="logo-text-accent">Cyber Library</span></span>
+          </a>
+          <p class="footer-description">A free, open-access platform dedicated to providing quality cybersecurity and IT learning resources to everyone, everywhere.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="GitHub" title="GitHub">🔗</a>
+            <a href="#" class="footer-social-link" aria-label="Twitter" title="Twitter">🐦</a>
+            <a href="#" class="footer-social-link" aria-label="Discord" title="Discord">💬</a>
+            <a href="#" class="footer-social-link" aria-label="YouTube" title="YouTube">📺</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="resources.html" class="footer-link">Resources</a>
+            <a href="categories.html" class="footer-link">Categories</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Categories</h4>
+          <div class="footer-links">
+            <a href="resources.html?category=Ethical%20Hacking" class="footer-link">Ethical Hacking</a>
+            <a href="resources.html?category=Cybersecurity" class="footer-link">Cybersecurity</a>
+            <a href="resources.html?category=Networking" class="footer-link">Networking</a>
+            <a href="resources.html?category=Web%20Security" class="footer-link">Web Security</a>
+            <a href="resources.html?category=Cloud%20Security" class="footer-link">Cloud Security</a>
+            <a href="resources.html?category=Programming" class="footer-link">Programming</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:hello@cyclopscyberlibrary.org" class="footer-link">📧 hello@cyclopscyberlibrary.org</a>
+            <span class="footer-link">📍 Cyber Education Hub</span>
+            <span class="footer-link">💬 Discord & forums coming soon</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cyclops Cyber Library</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/search.js"></script>
+
+</body>
+</html>

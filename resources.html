@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and filter all free cybersecurity and IT resources at Cyclops Cyber Library. Search, sort, and explore 65+ resources across 13+ categories.">
+  <meta name="keywords" content="cybersecurity resources, IT learning, free resources, cyber library, ethical hacking, network security, penetration testing, linux">
+  <meta name="author" content="Cyclops Cyber Library">
+  <meta name="theme-color" content="#0a0e17">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Resources - Cyclops Cyber Library">
+  <meta property="og:description" content="Browse our complete collection of free cybersecurity and IT learning resources.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cyclopscyberlibrary.org/resources">
+  <meta property="og:image" content="assets/images/og-banner.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Resources - Cyclops Cyber Library">
+  <meta name="twitter:description" content="Browse our complete collection of free cybersecurity and IT learning resources.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5L10 25v25c0 25 16 40 40 45 24-5 40-20 40-45V25L50 5z' fill='%2300f0ff' opacity='0.9'/%3E%3Cpath d='M50 12L18 28v22c0 20 13 33 32 37 19-4 32-17 32-37V28L50 12z' fill='%231a1f36'/%3E%3Cpath d='M50 20L26 33v18c0 16 10 26 24 29 14-3 24-13 24-29V33L50 20z' fill='%2300f0ff' opacity='0.6'/%3E%3Ctext x='50' y='68' font-size='36' font-weight='bold' text-anchor='middle' fill='%2300f0ff' font-family='Arial'%3E⊕%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5L10 25v25c0 25 16 40 40 45 24-5 40-20 40-45V25L50 5z' fill='%2300f0ff' opacity='0.9'/%3E%3Cpath d='M50 12L18 28v22c0 20 13 33 32 37 19-4 32-17 32-37V28L50 12z' fill='%231a1f36'/%3E%3Cpath d='M50 20L26 33v18c0 16 10 26 24 29 14-3 24-13 24-29V33L50 20z' fill='%2300f0ff' opacity='0.6'/%3E%3Ctext x='50' y='68' font-size='36' font-weight='bold' text-anchor='middle' fill='%2300f0ff' font-family='Arial'%3E⊕%3C/text%3E%3C/svg%3E">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+
+  <title>Resources - Cyclops Cyber Library</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+       ============================================================ -->
+  <div id="loading-overlay" class="page-loader" role="status" aria-label="Loading">
+    <div class="spinner spinner-lg" aria-hidden="true"></div>
+    <span class="page-loader-text">Loading...</span>
+    <div class="page-loader-bar">
+      <div class="page-loader-bar-inner"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="header">
+    <div class="header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">
+        <span class="logo-icon" aria-hidden="true">🔒</span>
+        <span class="logo-text">Cyclops <span class="logo-text-accent">Cyber Library</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav" id="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="resources.html" class="nav-link active">Resources</a>
+        <a href="categories.html" class="nav-link">Categories</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+          <span id="theme-icon" class="fas fa-moon"></span>
+        </button>
+        <button id="nav-toggle" class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main>
+
+    <!-- ============================================================
+         PAGE BANNER
+         ============================================================ -->
+    <section class="page-header">
+      <div class="page-header-bg"></div>
+      <div class="container">
+        <div class="page-header-content">
+
+          <!-- Breadcrumbs -->
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <span class="breadcrumb-item">
+              <a href="index.html">Home</a>
+            </span>
+            <span class="breadcrumb-separator">/</span>
+            <span class="breadcrumb-item active">Resources</span>
+          </nav>
+
+          <h1 class="page-title">Resources Library</h1>
+          <p class="page-description">Browse our complete collection of free cybersecurity and IT resources</p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         RESOURCES SECTION
+         ============================================================ -->
+    <section class="section resources-section" id="resources-section">
+      <div class="container">
+
+        <!-- Controls / Filter Bar -->
+        <div class="filter-bar">
+
+          <!-- Search Input -->
+          <div class="filter-search">
+            <input
+              type="text"
+              id="resources-search"
+              placeholder="Search resources..."
+              aria-label="Search resources"
+            >
+          </div>
+
+          <!-- Category Filter Buttons (populated by resources.js) -->
+          <div id="category-filters">
+            <!-- Populated by resources.js -->
+          </div>
+
+          <!-- Sort Dropdown -->
+          <select id="sort-select" class="filter-select" aria-label="Sort resources">
+            <option value="default">Default</option>
+            <option value="title-asc">Title A-Z</option>
+            <option value="title-desc">Title Z-A</option>
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+            <option value="rating">Highest Rated</option>
+            <option value="downloads">Most Popular</option>
+          </select>
+
+          <!-- Results Count -->
+          <span class="filter-results-count" id="results-count">Showing 0-0 of 0 resources</span>
+
+        </div>
+
+        <!-- Active Filter Tags (populated by resources.js) -->
+        <div class="active-filters" id="active-filters">
+          <!-- Populated by resources.js -->
+        </div>
+
+        <!-- Resources Grid (populated by resources.js) -->
+        <div class="resources-grid" id="resources-grid">
+          <!-- Populated by resources.js -->
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading-spinner" style="text-align:center;padding:3rem;">
+          <div class="spinner" aria-hidden="true"></div>
+        </div>
+
+        <!-- Empty State (shown when no results match filters) -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state-icon" aria-hidden="true">🔍</div>
+          <h3 class="empty-state-title">No resources found</h3>
+          <p class="empty-state-description">
+            Try adjusting your filters or search terms.
+          </p>
+          <button id="empty-state-reset-btn" class="btn btn-outline-green">
+            Clear All Filters
+          </button>
+        </div>
+
+        <!-- Pagination (populated by resources.js) -->
+        <nav class="pagination" id="pagination" aria-label="Resources pagination">
+          <!-- Populated by resources.js -->
+        </nav>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="Cyclops Cyber Library Home">
+            🔒 Cyclops Cyber Library
+          </a>
+          <p class="footer-description">
+            A free, open-access platform for cybersecurity and IT learning resources.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" aria-label="GitHub">
+              <span aria-hidden="true">🔗</span>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Twitter">
+              <span aria-hidden="true">🐦</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="resources.html" class="footer-link">Resources</a>
+            <a href="categories.html" class="footer-link">Categories</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+
+        <!-- Categories -->
+        <div>
+          <h4 class="footer-heading">Categories</h4>
+          <div class="footer-links">
+            <a href="resources.html?category=Ethical%20Hacking" class="footer-link">Ethical Hacking</a>
+            <a href="resources.html?category=Cybersecurity" class="footer-link">Cybersecurity</a>
+            <a href="resources.html?category=Linux" class="footer-link">Linux</a>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <div class="footer-links">
+            <span class="footer-link">contact@cyclopslibrary.dev</span>
+            <span class="footer-link">San Francisco, CA</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 Cyclops Cyber Library</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+       ============================================================ -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/resources.js"></script>
+
+</body>
+</html>

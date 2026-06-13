@@ -1,0 +1,779 @@
+/* ============================================
+   Cyclops Cyber Library - Responsive Stylesheet
+   Mobile-first responsive overrides & media queries
+   ============================================ */
+
+/* --------------------------------------------
+   Base: 0px and up (default mobile styles)
+   -------------------------------------------- */
+
+/* Typography adjustments for small screens */
+body {
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-text-size-adjust: 100%;
+}
+
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.125rem; }
+h5, h6 { font-size: 1rem; }
+
+p, li, blockquote, figcaption {
+    font-size: 0.95rem;
+}
+
+/* Touch-friendly targets */
+a, button, input, select, textarea, label, summary,
+.nav-link, .btn, .card, .category-item, .footer-link,
+[role="button"], .accordion-header, .tag, .badge,
+.pagination a, .pagination button {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+a, button, .btn, [role="button"], summary {
+    cursor: pointer;
+}
+
+/* Spacing adjustments */
+.container, .wrapper, main, section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Navigation: hamburger by default */
+.navbar .nav-menu,
+.nav .nav-links,
+.top-nav .menu,
+header nav ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.navbar .nav-menu.active,
+.nav .nav-links.active,
+.top-nav .menu.active,
+header nav ul.active {
+    display: flex;
+}
+
+.navbar-toggler,
+.hamburger,
+.menu-toggle,
+.nav-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Resource cards: single column */
+.resource-grid,
+.card-grid,
+.resources-container,
+.cards-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+/* Hero: stacked */
+.hero,
+.hero-section,
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hero-image,
+.hero-visual,
+.hero-illustration {
+    order: -1;
+}
+
+/* Search bar: full width */
+.search-bar,
+.search-container,
+.search-form,
+.search-wrapper {
+    width: 100%;
+}
+
+.search-bar input[type="text"],
+.search-bar input[type="search"],
+.search-container input,
+.search-form input {
+    width: 100%;
+    font-size: 16px;
+}
+
+/* Categories: 2 columns */
+.category-grid,
+.categories-container,
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+/* Footer: stacked */
+footer,
+.site-footer,
+.footer-content,
+.footer-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+}
+
+.footer-bottom,
+.footer-legal {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+}
+
+/* Form elements properly sized */
+input, select, textarea, button, .btn, .form-control {
+    font-size: 16px;
+    padding: 0.75rem;
+    border-radius: 0.375rem;
+}
+
+/* Modal: full-screen on mobile */
+.modal,
+.modal-overlay,
+.dialog {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1050;
+}
+
+.modal-content,
+.modal-dialog,
+.dialog-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border-radius: 0;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header {
+    padding: 1rem;
+    min-height: 56px;
+}
+
+.modal-body {
+    padding: 1rem;
+    flex: 1;
+}
+
+.modal-footer {
+    padding: 1rem;
+}
+
+/* Hide desktop elements on mobile */
+.desktop-only,
+.hide-mobile,
+.show-desktop {
+    display: none !important;
+}
+
+.mobile-only,
+.show-mobile,
+.hide-desktop {
+    display: block;
+}
+
+/* Reduced motion: respect user preference */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .fade-in, .slide-up, .animate, .animated,
+    [class*="animate-"], [class*="animation-"] {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 480px (Small devices landscape)
+   -------------------------------------------- */
+@media (min-width: 480px) {
+    body {
+        font-size: 16.5px;
+    }
+
+    h1 { font-size: 1.875rem; }
+    h2 { font-size: 1.625rem; }
+    h3 { font-size: 1.35rem; }
+
+    .container, .wrapper, main, section {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+
+    section {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        gap: 1.25rem;
+    }
+
+    .category-grid,
+    .categories-container,
+    .categories-grid {
+        gap: 1rem;
+    }
+
+    .modal-header {
+        padding: 1.25rem;
+    }
+
+    .modal-body {
+        padding: 1.25rem;
+    }
+
+    .modal-footer {
+        padding: 1.25rem;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 576px (Tablets portrait / Large phones)
+   -------------------------------------------- */
+@media (min-width: 576px) {
+    .container, .wrapper {
+        max-width: 540px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    main, section {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+
+    .category-grid,
+    .categories-container,
+    .categories-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        gap: 1.5rem;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 768px (Tablets landscape / Small desktops)
+   -------------------------------------------- */
+@media (min-width: 768px) {
+    body {
+        font-size: 17px;
+    }
+
+    h1 { font-size: 2.25rem; }
+    h2 { font-size: 1.875rem; }
+    h3 { font-size: 1.5rem; }
+
+    .container, .wrapper {
+        max-width: 720px;
+    }
+
+    section {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    /* Navigation: horizontal on desktop */
+    .navbar-toggler,
+    .hamburger,
+    .menu-toggle,
+    .nav-toggle {
+        display: none;
+    }
+
+    .navbar .nav-menu,
+    .nav .nav-links,
+    .top-nav .menu,
+    header nav ul {
+        display: flex;
+        flex-direction: row;
+        width: auto;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .navbar .nav-menu.active,
+    .nav .nav-links.active,
+    .top-nav .menu.active,
+    header nav ul.active {
+        display: flex;
+    }
+
+    /* Resource cards: 2 columns */
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Categories: 3 columns (already set at 576) */
+    .category-grid,
+    .categories-container,
+    .categories-grid {
+        gap: 1.25rem;
+    }
+
+    /* Search bar: centered */
+    .search-bar,
+    .search-container,
+    .search-form,
+    .search-wrapper {
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Hero: side-by-side */
+    .hero,
+    .hero-section,
+    .hero-content {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-image,
+    .hero-visual,
+    .hero-illustration {
+        order: 0;
+        flex: 1;
+    }
+
+    .hero-text,
+    .hero-copy {
+        flex: 1;
+    }
+
+    /* Footer: grid */
+    footer,
+    .site-footer,
+    .footer-content,
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .footer-bottom,
+    .footer-legal {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+    /* Modal: centered on desktop */
+    .modal,
+    .modal-overlay,
+    .dialog {
+        position: fixed;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .modal-content,
+    .modal-dialog,
+    .dialog-content {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: auto;
+        height: auto;
+        max-width: 600px;
+        max-height: 80vh;
+        margin: 1.75rem auto;
+        border-radius: 0.5rem;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+
+    /* Hide/show elements by screen size */
+    .mobile-only,
+    .show-mobile {
+        display: none !important;
+    }
+
+    .desktop-only,
+    .show-desktop,
+    .hide-mobile {
+        display: block;
+    }
+
+    .hide-desktop {
+        display: none !important;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 992px (Medium desktops)
+   -------------------------------------------- */
+@media (min-width: 992px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    h3 { font-size: 1.625rem; }
+
+    .container, .wrapper {
+        max-width: 960px;
+    }
+
+    section {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    /* Resource cards: 3 columns */
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.75rem;
+    }
+
+    /* Categories: 4 columns */
+    .category-grid,
+    .categories-container,
+    .categories-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.5rem;
+    }
+
+    /* Footer: 3 columns */
+    footer,
+    .site-footer,
+    .footer-content,
+    .footer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Search bar */
+    .search-bar,
+    .search-container,
+    .search-form,
+    .search-wrapper {
+        max-width: 550px;
+    }
+
+    /* Modal wider */
+    .modal-content,
+    .modal-dialog,
+    .dialog-content {
+        max-width: 700px;
+    }
+
+    .navbar .nav-menu,
+    .nav .nav-links,
+    .top-nav .menu,
+    header nav ul {
+        gap: 1rem;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 1200px (Large desktops)
+   -------------------------------------------- */
+@media (min-width: 1200px) {
+    body {
+        font-size: 17.5px;
+    }
+
+    h1 { font-size: 2.75rem; }
+    h2 { font-size: 2.25rem; }
+    h3 { font-size: 1.75rem; }
+
+    .container, .wrapper {
+        max-width: 1140px;
+    }
+
+    section {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    /* Resource cards: 4 columns */
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2rem;
+    }
+
+    /* Footer: 4 columns */
+    footer,
+    .site-footer,
+    .footer-content,
+    .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 2.5rem;
+    }
+
+    .search-bar,
+    .search-container,
+    .search-form,
+    .search-wrapper {
+        max-width: 600px;
+    }
+
+    .modal-content,
+    .modal-dialog,
+    .dialog-content {
+        max-width: 800px;
+    }
+
+    .navbar .nav-menu,
+    .nav .nav-links,
+    .top-nav .menu,
+    header nav ul {
+        gap: 1.5rem;
+    }
+}
+
+/* --------------------------------------------
+   Breakpoint: 1400px (Extra large desktops)
+   -------------------------------------------- */
+@media (min-width: 1400px) {
+    body {
+        font-size: 18px;
+    }
+
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.5rem; }
+    h3 { font-size: 1.875rem; }
+
+    .container, .wrapper {
+        max-width: 1320px;
+    }
+
+    section {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+
+    .resource-grid,
+    .card-grid,
+    .resources-container,
+    .cards-wrapper {
+        gap: 2.25rem;
+    }
+
+    .search-bar,
+    .search-container,
+    .search-form,
+    .search-wrapper {
+        max-width: 650px;
+    }
+
+    .modal-content,
+    .modal-dialog,
+    .dialog-content {
+        max-width: 900px;
+    }
+
+    footer,
+    .site-footer,
+    .footer-content,
+    .footer-grid {
+        gap: 3rem;
+    }
+}
+
+/* --------------------------------------------
+   Print Stylesheet
+   -------------------------------------------- */
+@media print {
+    *, *::before, *::after {
+        background: #fff !important;
+        color: #000 !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+        margin: 0;
+        padding: 0;
+    }
+
+    a, a:visited {
+        text-decoration: underline;
+        color: #000 !important;
+    }
+
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+        font-weight: normal;
+    }
+
+    a[href^="#"]::after,
+    a[href^="javascript:"]::after {
+        content: "";
+    }
+
+    abbr[title]::after {
+        content: " (" attr(title) ")";
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        page-break-after: avoid;
+        page-break-inside: avoid;
+    }
+
+    h1 { font-size: 24pt; }
+    h2 { font-size: 20pt; }
+    h3 { font-size: 16pt; }
+
+    p, li, blockquote {
+        orphans: 3;
+        widows: 3;
+    }
+
+    img, svg, figure, video, canvas {
+        max-width: 100% !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+
+    table {
+        border-collapse: collapse;
+        font-size: 10pt;
+    }
+
+    th, td {
+        border: 1px solid #000;
+        padding: 0.5rem;
+    }
+
+    /* Hide non-essential elements */
+    nav, .navbar, .nav, header nav,
+    .navbar-toggler, .hamburger, .menu-toggle,
+    .search-bar, .search-container, .search-form,
+    .modal, .modal-overlay, .dialog,
+    .footer-bottom, .footer-legal,
+    .breadcrumb, .pagination, .pager,
+    .btn, .button, [role="button"],
+    form, input, select, textarea, button,
+    .sidebar, .aside, aside,
+    .social-share, .share-buttons,
+    .comments, .comment-section,
+    .cookie-consent, .gdpr-banner,
+    .newsletter, .subscribe-form,
+    .back-to-top, .scroll-top,
+    .ads, .advertisement, [class*="ad-"],
+    .video-wrapper, .video-container,
+    iframe, embed, object,
+    .carousel, .slider, .slideshow,
+    .tabs > .tab-content:not(.active),
+    .accordion > .accordion-panel:not(.active),
+    [data-print-hidden],
+    .print-hide,
+    .no-print {
+        display: none !important;
+    }
+
+    .print-only,
+    [data-print-show] {
+        display: block !important;
+    }
+
+    .container, .wrapper {
+        max-width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .resource-grid,
+    .card-grid,
+    .cards-wrapper {
+        display: block;
+    }
+
+    .resource-card,
+    .card {
+        page-break-inside: avoid;
+        break-inside: avoid;
+        margin-bottom: 1rem;
+        border: 1px solid #ccc;
+        padding: 0.75rem;
+    }
+
+    .hero, .hero-section {
+        flex-direction: column;
+    }
+
+    footer, .site-footer, .footer-content {
+        display: block;
+        border-top: 1px solid #000;
+        padding-top: 1rem;
+        margin-top: 2rem;
+    }
+
+    @page {
+        margin: 2cm;
+    }
+}
